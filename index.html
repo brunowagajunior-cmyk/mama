@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sto lat, Mamo! ♥</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#752039;background:#fff6e3;font-family:Georgia,'Times New Roman',serif;text-align:center}
+main{position:relative;isolation:isolate;overflow:hidden;min-height:100svh;display:grid;place-items:center;padding:50px 16px;background:radial-gradient(ellipse,#fffbed 28%,#ffe8cd)}
+.garden{position:absolute;inset:0;z-index:-2}
+.garden svg{position:absolute;height:100%;width:32%;left:0;top:0;overflow:visible}
+.garden svg+svg{left:auto;right:0;transform:scaleX(-1)}
+.grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.115;mix-blend-mode:multiply}
+section{animation:appear .75s both}
+small{font:700 clamp(10px,1.4vw,14px) Arial,sans-serif;letter-spacing:.27em;text-transform:uppercase}
+h1{font-size:min(10vw,13svh,128px);line-height:1;margin:18px 0 0;font-weight:400;letter-spacing:-.055em}
+em{color:#c6304d}
+.cake{display:block;width:min(330px,44svh,65vw);margin:8px auto 0;cursor:pointer}
+#fire{transform-origin:160px 61px;animation:dance .55s infinite alternate ease-in-out}
+p{font-size:clamp(18px,2vw,24px);margin:14px auto 22px;line-height:1.45}
+button{border:none;cursor:pointer;background:#982140;color:#fff8e6;border-radius:60px;font:600 16px Arial,sans-serif;padding:18px 30px;box-shadow:0 5px #6f1731;transition:transform .2s}
+button:hover{transform:translateY(-3px);background:#ac2347}
+button:active{transform:translateY(3px)}
+button:focus-visible{outline:3px solid #264d42;outline-offset:7px}
+[hidden]{display:none}
+#letter{width:min(560px,54vw);padding:24px 0}
+h2{font-weight:400;font-style:italic;font-size:clamp(38px,5vw,70px);margin:12px auto}
+#letter p{font-size:clamp(18px,1.8vw,23px);text-wrap:pretty}
+#again{background:transparent;color:#982140;box-shadow:none;text-decoration:underline;text-underline-offset:5px;font-size:14px}
+i{position:absolute;top:-35px;pointer-events:none;animation:fall 4s linear forwards;font-style:normal}
+@keyframes fall{to{transform:translate(6vw,120vh) rotate(470deg)}}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}}
+@keyframes dance{to{transform:rotate(6deg) scale(.93,1.08)}}
+@media(max-aspect-ratio:1/1){
+.garden svg{width:38%;height:100%;left:-15%}
+.garden svg+svg{right:-15%}
+h1{font-size:min(13vw,10svh)}
+#letter{width:88vw;background:#fff8e9ed;border-radius:46px;padding:24px 15px}
+p{max-width:68vw}
+#cover{background:radial-gradient(ellipse,#fff7e6 52%,transparent 73%)}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}i{display:none}}
+</style>
+<main>
+<div class="garden" aria-hidden="true"></div>
+<section id="cover">
+<small>♡ &nbsp; W dniu urodzin &nbsp; ♡</small>
+<h1>Sto lat, <em>Mamo!</em></h1>
+<svg class="cake" aria-hidden="true" viewBox="0 0 320 280">
+<defs>
+<radialGradient id="light"><stop stop-color="#ffce54" stop-opacity=".67"/><stop offset="1" stop-color="#ffcd52" stop-opacity="0"/></radialGradient>
+<pattern id="candy" width="18" height="15" patternUnits="userSpaceOnUse"><rect width="18" height="15" fill="#fff3dc"/><path d="M-5 14L23 1" stroke="#dc4760" stroke-width="6"/></pattern>
+</defs>
+<ellipse cx="160" cy="254" rx="145" ry="20" fill="#dc986d" opacity=".27"/>
+<ellipse cx="160" cy="244" rx="149" ry="21" fill="#36685a"/>
+<ellipse cx="160" cy="239" rx="149" ry="20" fill="#82afa0"/>
+<ellipse cx="160" cy="238" rx="130" ry="14" fill="#ffebba"/>
+<rect x="43" y="130" width="234" height="111" rx="11" fill="#e36b79"/>
+<path d="M43 198H277V215H43Z" fill="#ffc59f"/>
+<path fill="#ffa8aa" d="M43 136H277V174Q254 210 230 174Q207 210 184 174Q160 210 136 174Q113 210 90 174Q67 210 43 174Z"/>
+<path fill="#fff5da" d="M40 135Q40 110 160 110T280 135V155Q280 175 263 166T232 168T200 166T166 168T130 165T94 167T60 166Q40 176 40 158Z"/>
+<g id="icing"></g>
+<rect x="151" y="69" width="18" height="65" rx="4" fill="url(#candy)"/>
+<path d="M160 71v-17" stroke="#713126" stroke-width="3"/>
+<g id="fire"><circle cx="160" cy="40" r="52" fill="url(#light)"/><path fill="#ff852c" d="M160 62Q132 56 162 9C163 28 195 52 160 62"/><path fill="#ffe473" d="M160 61Q146 54 161 33Q177 57 160 61"/></g>
+<path fill="#b92645" d="M160 224C98 187 147 161 160 187C173 161 222 187 160 224"/>
+<path fill="#eca328" d="M61 42q0 24 16 24q-16 0-16 24q0-24-16-24q16 0 16-24M248 22q0 28 18 28q-18 0-18 28q0-28-18-28q18 0 18-28M292 83l4 10 9 4-9 4-4 10-4-10-9-4 9-4Z"/>
+</svg>
+<p>Pomyśl życzenie…</p>
+<button id="blow">Zdmuchnij świeczkę &nbsp; ✧</button>
+</section>
+<section id="letter" hidden>
+<small>♥ &nbsp; Dla Ciebie &nbsp; ♥</small>
+<h2 tabindex="-1" style="outline:none">Kochana Mamo,</h2>
+<p>wiesz, co szczególnie w Tobie kocham? To, że kiedy pytasz „Jak minął dzień?”, naprawdę masz czas na całą odpowiedź.</p>
+<p>Życzę Ci poranków bez pośpiechu, kawy wypitej, póki jest gorąca, i tylu powodów do śmiechu, żeby aż bolały Cię policzki.</p>
+<p>A przy najbliższym spotkaniu opowiedz mi o swoim marzeniu. Może uda nam się je spełnić razem?</p>
+<h2 style="font-size:2em">Kocham Cię! ♥</h2>
+<button id="again">Zapal świeczkę jeszcze raz</button>
+</section>
+<svg class="grain" aria-hidden="true"><filter id="paper"><feTurbulence baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#paper)"/></svg>
+</main>
+<script id="art">
+const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+document.querySelector('#icing').innerHTML=repeat(13,i=>'<circle cx="'+(52+i*18)+'" cy="235" r="10" fill="#fff2d6"/>')+repeat(4,i=>'<g transform="translate('+[72,115,205,248][i]+' '+[129,118,118,129][i]+')"><circle r="16" fill="#bf2141"/><circle cx="-5" cy="-5" r="4" fill="#ff9288"/><path d="M0 -13q1 -16 13 -20" stroke="#356651" stroke-width="3" fill="none"/></g>');
+function flower(x,y,s,c,n){
+return `<g transform="translate(${x} ${y}) scale(${s}) rotate(${y%65})">${repeat(n,i=>`<g transform="rotate(${i*360/n})"><ellipse cy="-34" rx="${n>8?12:21}" ry="33" fill="${c}"/><path d="M0 0Q-7 -26 1 -53Q6 -27 0 0" fill="#7a1535" opacity=".16"/></g>`)}<circle r="20" fill="#77253a"/>${repeat(12,i=>`<circle transform="rotate(${i*30})" cy="-14" r="3" fill="#ffca59"/>`)}<circle r="8" fill="#efa631"/></g>`
+}
+function sprig(x,y,a,s){
+return `<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0 0Q-18 -89 0 -190" stroke="#326557" stroke-width="4" fill="none"/>${repeat(7,i=>`<path transform="translate(-8 ${-12-i*22}) scale(${i%2?1:-1} 1)" d="M0 0Q-4 -46 53 -58Q48 -13 0 0" fill="${['#427461','#70965d','#20564a'][i%3]}"/>` )}</g>`
+}
+const pink='#f88598',red='#d5334d',yellow='#ffa828',peach='#ffafa2';
+document.querySelector('.garden').innerHTML=repeat(2,k=>`<svg viewBox="0 0 320 800" preserveAspectRatio="none"><g transform="${k?'translate(0 800) scale(1 -1)':''}">${[[4,204,21,1.3],[15,114,72,1.42],[0,315,41,.93],[20,496,7,1],[9,695,22,1.1],[12,790,52,1.45],[100,816,84,1.2],[32,300,160,.8]].map(t=>sprig(...t)).join('')}${[[36,76,1.4,red,7],[176,36,.87,yellow,12],[113,182,.86,pink,6],[12,287,.69,peach,11],[47,446,.55,yellow,10],[3,553,1,pink,7],[132,627,.59,red,6],[78,739,1.42,k?red:peach,8],[255,789,.79,yellow,12],[256,99,.34,red,5],[132,341,.29,red,5]].map(t=>flower(...t)).join('')}${repeat(19,i=>`<circle cx="${77+i*83%152}" cy="${i*127%795}" r="${3+i%4}" fill="#efab37"/>`)}</g></svg>`);
+</script>
+<script>
+const cover=document.querySelector('#cover'),letter=document.querySelector('#letter'),blow=document.querySelector('#blow'),fire=document.querySelector('#fire');
+function wish(){
+ if(blow.disabled)return;
+ blow.disabled=true;
+ fire.style.visibility='hidden';
+ setTimeout(()=>{
+ cover.hidden=true;letter.hidden=false;
+ letter.querySelector('h2').focus({preventScroll:true});window.scrollTo(0,0);
+ for(let j=0;j<64;j++){
+ const bit=document.createElement('i');
+ bit.setAttribute('aria-hidden','true');bit.textContent=j%3?'♥':'✦';
+ bit.style.cssText='left:'+Math.random()*98+'%;color:'+['#e45470','#efac28','#f79fa9'][j%3]+';font-size:'+(9+Math.random()*19)+'px;animation-delay:'+Math.random()*1.4+'s';
+ document.querySelector('main').append(bit);setTimeout(()=>bit.remove(),5600)
+ }
+ },450)
+}
+blow.onclick=wish;document.querySelector('.cake').onclick=wish;
+document.querySelector('#again').onclick=()=>{
+ document.querySelectorAll('i').forEach(el=>el.remove());
+ letter.hidden=true;cover.hidden=false;fire.style.visibility='';blow.disabled=false;blow.focus({preventScroll:true});window.scrollTo(0,0)
+}
+</script>
+</html>
